@@ -1,0 +1,206 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="CloseAllApplications" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="1476.7304347826087,2351.582608695652" sap2010:WorkflowViewState.IdRef="CloseAllApplications_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>System.Reflection</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="Do the necessary procedures for ending the process (e.g., logout) and close the used applications." DisplayName="Close All Applications" sap:VirtualizedContainerService.HintSize="670.3304347826087,2286.469565217391" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:Boolean" Name="isChromeClose" />
+      <Variable x:TypeArguments="x:Boolean" Name="isExcelClose" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log message (close applications)" sap:VirtualizedContainerService.HintSize="607.7217391304348,140.24347826086955" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Trace" Message="[&quot;Closing applications...&quot;]" />
+    <ui:InterruptibleDoWhile CurrentIndex="{x:Null}" DisplayName="Do While" sap:VirtualizedContainerService.HintSize="607.7217391304348,939.1304347826086" sap2010:WorkflowViewState.IdRef="InterruptibleDoWhile_1" MaxIterations="20">
+      <ui:InterruptibleDoWhile.Body>
+        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="573.495652173913,803.895652173913" sap2010:WorkflowViewState.IdRef="Sequence_3">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Assign sap:VirtualizedContainerService.HintSize="530.9217391304347,80.1391304347826" sap2010:WorkflowViewState.IdRef="Assign_2">
+            <Assign.To>
+              <OutArgument x:TypeArguments="x:Boolean">[isChromeClose]</OutArgument>
+            </Assign.To>
+            <Assign.Value>
+              <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+            </Assign.Value>
+          </Assign>
+          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" ContinueOnError="True" DisplayName="Use Browser Chrome: Nouvel onglet" sap:VirtualizedContainerService.HintSize="530.9217391304347,594.3652173913043" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" OpenMode="Never" ScopeGuid="253f6581-0bba-41a5-bddb-02cc3d3cb8dc" Timeout="2" Version="V2" WindowResize="Maximize">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="496.695652173913,378.1565217391304" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="434.0869565217391,80.97391304347826" sap2010:WorkflowViewState.IdRef="Assign_1">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:Boolean">[isChromeClose]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                  <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="434.0869565217391,141.91304347826087" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="[UiPath.Core.Activities.LogLevel.Trace]" Message="[&quot;Fermeture des onglets Chrome....&quot;]" />
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="-9, -9, 1938, 1040" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="3f1598bcc4d0f32b9bdb722c4041b7fb.png" Selector="&lt;html app='chrome.exe' /&gt;" Title="Nouvel onglet" Url="chrome://newtab/" />
+            </uix:NApplicationCard.TargetApp>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:InterruptibleDoWhile.Body>
+      <ui:InterruptibleDoWhile.Condition>
+        <VisualBasicValue x:TypeArguments="x:Boolean" ExpressionText="isChromeClose = False" />
+      </ui:InterruptibleDoWhile.Condition>
+    </ui:InterruptibleDoWhile>
+    <ui:InterruptibleDoWhile CurrentIndex="{x:Null}" DisplayName="Do While" sap:VirtualizedContainerService.HintSize="607.7217391304348,830.6086956521739" sap2010:WorkflowViewState.IdRef="InterruptibleDoWhile_2" MaxIterations="20">
+      <ui:InterruptibleDoWhile.Body>
+        <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="573.495652173913,695.3739130434782" sap2010:WorkflowViewState.IdRef="Sequence_6">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <Assign sap:VirtualizedContainerService.HintSize="530.9217391304347,80.1391304347826" sap2010:WorkflowViewState.IdRef="Assign_3">
+            <Assign.To>
+              <OutArgument x:TypeArguments="x:Boolean">[isExcelClose]</OutArgument>
+            </Assign.To>
+            <Assign.Value>
+              <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+            </Assign.Value>
+          </Assign>
+          <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Always" ContinueOnError="True" DisplayName="Use Application: Excel" sap:VirtualizedContainerService.HintSize="530.9217391304347,485.8434782608695" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" OpenMode="Never" ScopeGuid="7cf68581-65a8-4c00-83f6-579839cd710e" Timeout="2" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="496.695652173913,196.17391304347825" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Assign sap:VirtualizedContainerService.HintSize="434.0869565217391,80.97391304347826" sap2010:WorkflowViewState.IdRef="Assign_4">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:Boolean">[isExcelClose]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="150, 150, 1440, 742" Arguments="c:\program files\microsoft office\root\office16\excel.exe" FilePath="C:\Program Files\Microsoft Office\root\Office16\excel.exe" IconBase64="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" InformativeScreenshot="ff32fd0cd33a91bcca18b232dd27a8e4.png" Selector="&lt;wnd app='excel.exe' cls='XLMAIN' title='Excel' /&gt;" Title="Excel" />
+            </uix:NApplicationCard.TargetApp>
+          </uix:NApplicationCard>
+        </Sequence>
+      </ui:InterruptibleDoWhile.Body>
+      <ui:InterruptibleDoWhile.Condition>
+        <VisualBasicValue x:TypeArguments="x:Boolean" ExpressionText="isExcelClose = False" />
+      </ui:InterruptibleDoWhile.Condition>
+    </ui:InterruptibleDoWhile>
+    <ui:InvokeWorkflowFile ArgumentsVariable="{x:Null}" ContinueOnError="{x:Null}" DisplayName="Framework\KillAllProcesses.xaml - Invoke Workflow File" sap:VirtualizedContainerService.HintSize="607.7217391304348,112.69565217391303" sap2010:WorkflowViewState.IdRef="InvokeWorkflowFile_2" UnSafe="False" WorkflowFileName="Framework\KillAllProcesses.xaml">
+      <ui:InvokeWorkflowFile.Arguments>
+        <scg:Dictionary x:TypeArguments="x:String, Argument" />
+      </ui:InvokeWorkflowFile.Arguments>
+    </ui:InvokeWorkflowFile>
+  </Sequence>
+</Activity>
